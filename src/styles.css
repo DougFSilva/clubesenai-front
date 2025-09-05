@@ -1,1 +1,39 @@
 /* You can add global styles to this file, and also import other style files */
+
+:root {
+    --cor-principal: rgba(220, 20, 60, 1);
+    --cor-principal-90: rgba(220, 20, 60, 0.9);
+    --cor-principal-70: rgba(220, 20, 60, 0.7);
+    --cor-principal-50: rgba(220, 20, 60, 0.5);
+
+    --cor-secundaria: rgba(255, 69, 0, 1);
+    --cor-secundaria-90: rgba(255, 69, 0, 0.9);
+    --cor-secundaria-70: rgba(255, 69, 0, 0.7);
+    --cor-secundaria-50: rgba(255, 69, 0, 0.5);
+
+    --cor-sucesso: rgba(76, 175, 80, 1);
+    --cor-sucesso-90: rgba(76, 175, 80, 0.9);
+    --cor-sucesso-70: rgba(76, 175, 80, 0.7);
+    --cor-sucesso-50: rgba(76, 175, 80, 0.5);
+
+    --cor-erro: rgba(220, 53, 69, 1);
+    --cor-erro-90: rgba(220, 53, 69, 0.9);
+    --cor-erro-70: rgba(220, 53, 69, 0.7);
+    --cor-erro-50: rgba(220, 53, 69, 0.5);
+
+    --cor-aviso: rgba(255, 193, 7, 1);
+    --cor-aviso-90: rgba(255, 193, 7, 0.9);
+    --cor-aviso-70: rgba(255, 193, 7, 0.7);
+    --cor-aviso-50: rgba(255, 193, 7, 0.5);
+
+    --cor-texto-principal: rgba(33, 33, 33, 1);
+    --cor-texto-secundario: rgba(117, 117, 117, 1);
+    --cor-texto-invertido: rgba(255, 255, 255, 1);
+
+    --cor-fundo: rgba(250, 250, 250, 1);
+    --cor-fundo-secundario: rgba(245, 245, 245, 1);
+    --cor-fundo-accent: rgba(220, 20, 60, 0.05);
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
